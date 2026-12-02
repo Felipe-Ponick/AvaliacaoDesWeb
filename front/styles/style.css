@@ -1,0 +1,204 @@
+:root {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #17212b;
+    background: #e8edf0;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background:
+        linear-gradient(120deg, rgba(10, 23, 31, 0.78), rgba(15, 33, 40, 0.42)),
+        url("../img/foto_trabalhador.jpg") center / cover fixed no-repeat;
+}
+
+main {
+    width: min(100% - 32px, 1040px);
+    margin: 0 auto;
+    padding: 48px 0;
+}
+
+header,
+section {
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    border-radius: 18px;
+    background: rgba(255, 255, 255, 0.20);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.2);
+}
+
+header {
+    padding: 30px 34px;
+    border-top: 5px solid #d97732;
+}
+
+header h1 {
+    margin: 0;
+    color: #183541;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    letter-spacing: -0.04em;
+}
+
+header p {
+    margin: 10px 0 0;
+    color: #d97732;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+section {
+    margin-top: 20px;
+    padding: 26px 30px;
+}
+
+section span {
+    color: #c06427;
+    font-size: 0.77rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+section h2 {
+    margin: 7px 0 0;
+    color: #183541;
+    font-size: 1.35rem;
+}
+
+.fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.field {
+    display: flex;
+    min-width: 0;
+    flex-direction: column;
+    gap: 8px;
+    color: #354750;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+input,
+select {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid #ccd5d9;
+    border-radius: 9px;
+    background-color: #fff;
+    color: #17212b;
+    font: inherit;
+    font-weight: 400;
+    transition: border-color 150ms ease, box-shadow 150ms ease;
+}
+
+input:focus,
+select:focus {
+    border-color: #d97732;
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(217, 119, 50, 0.18);
+}
+
+.action {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 26px;
+}
+
+.action button {
+    min-height: 42px;
+    padding: 10px 16px;
+    border: 1px solid transparent;
+    border-radius: 9px;
+    color: #fff;
+    cursor: pointer;
+    font: inherit;
+    font-size: 0.9rem;
+    font-weight: 650;
+    transition: background-color 150ms ease, transform 150ms ease;
+}
+
+.action button:hover {
+    transform: translateY(-1px);
+}
+
+.action .primary {
+    background: #1d6570;
+}
+
+.action .primary:hover {
+    background: #15515b;
+}
+
+.action .secondary {
+    border-color: #cdd7db;
+    background: #f2f5f6;
+    color: #29414a;
+}
+
+.action .secondary:hover {
+    background: #e4ebed;
+}
+
+.action .danger {
+    background: #ad493d;
+}
+
+.action .danger:hover {
+    background: #92382f;
+}
+
+.feedback {
+    min-height: 1.5em;
+    margin: 18px 0 0;
+    color: #29414a;
+    font-weight: 600;
+}
+
+#listaProdutos {
+    display: grid;
+    gap: 10px;
+    margin: 20px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+#listaProdutos li {
+    padding: 14px 16px;
+    border: 1px solid #e0e6e8;
+    border-left: 4px solid #d97732;
+    border-radius: 9px;
+    background: #f8fafb;
+    color: #354750;
+    line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+    main {
+        width: min(100% - 20px, 1040px);
+        padding: 20px 0;
+    }
+
+    header,
+    section {
+        border-radius: 14px;
+    }
+
+    header {
+        padding: 24px 22px;
+    }
+
+    section {
+        padding: 22px 18px;
+    }
+}

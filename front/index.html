@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestão de Produtos</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <main>
+       <header>
+            <h1>Estoque do Ponick</h1>
+            <p>Cadastre, consulte, atualize a quantidade e remova produtos em um só lugar.</p>
+       </header>
+
+        <section>
+            <div>
+
+            <span>Movimentações do estoque</span>
+            <h2>Dados do produto</h2>
+
+            </div>
+
+            <div class="fields">
+                <label class="field" for="id">
+                    <span>ID:</span>
+                    <input type="text" id="id" placeholder="Ex:007" autocomplete="off">
+                </label>
+                <label class="field">
+                    <span>Nome do Produto:</span>
+                    <input type="text" id="nomeProduto" placeholder="Ex:007" autocomplete="off">
+                </label>
+                <label class="field">
+                    <span>Quantidade:</span>
+                    <input type="number" id="quantidade" placeholder="Ex:007" autocomplete="off">
+                </label>
+                <label class="field" for="entradaSaida">
+                    <span>Movimentação:</span>
+                    <select id="entradaSaida">
+                        <option value="true">Entrada no estoque</option>
+                        <option value="false">Saída do estoque</option>
+                    </select>
+                </label>
+                <label class="field">
+                    <span>Responsável:</span>
+                    <input type="text" id="responsavel" placeholder="Ex: Maria" autocomplete="off">
+                </label>
+
+            </div>
+
+            <div class="action">
+                <button class="primary" type="button" onclick="criar()">Cadastrar produto no estoque</button>
+                <button class="secondary" type="button" onclick="buscarTodos()">Buscar todos</button>
+                <button class="secondary" type="button" onclick="alterar()">Registrar movimentação do estoque</button>
+                <button class="danger" type="button" onclick="deletar()">Remover produto do estoque</button>
+            </div>
+
+            <p class="feedback" id="resultado"></p>
+        </section>
+
+        <section>
+            <div>
+                <span>CADASTRADOS</span>
+                <h2>Lista de produtos</h2>
+            </div>
+            <ul id="listaProdutos"></ul>
+        </section>
+    </main>
+    <script src="scripts/index.js"></script>
+</body>
+</html>
